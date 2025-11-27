@@ -26,3 +26,7 @@ Therefore after this, as soon as the adk launched, I gave my details direclty to
 "description": "Discuss O2O models",
 "with_whom": "Manik"
 }
+
+
+ output_key="calender_event_details"
+ The event we will generate will saved in a state named "calender_event_details".

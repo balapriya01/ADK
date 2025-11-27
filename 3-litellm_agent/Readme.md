@@ -1,5 +1,7 @@
 LiteLLM 
 
+It is a free library that we can use, that handles all the complexcities of working with different models like open AI, claude, llama, handles complexicites with each one of them and gives us one single library to interact with all of these different models 
+
 LiteLLM is a Python library that simplifies using over 100 different Large Language Models (LLMs) like those from OpenAI, Anthropic (Claude), Cohere, and open-source models like Llama.
 
 Its main purpose is to provide a unified interface. Instead of writing different code to call each model's unique API.
@@ -8,7 +10,7 @@ The first technology we're going to be using to connect our ADK agents to all so
 
 So OpenAI claude whatever model you want to use you pass it in right here and then you just pass in a message. So that's the first technology we're going to be using cuz ADK actually imports light LLM.
 
-The next technology we're going to use is Open Router. Now, Open Router is a tool that allows us to purchase tokens that can be used for any model. So, it is basically one tool that allows you to connect to OpenAI Claude and these are actually to make requests over to the different servers. So, you can look up any model that you want. 
+The next technology we're going to use is Open Router. Now, Open Router is a tool that allows us to purchase tokens that can be used for any model. So, it is basically one tool that allows you to connect to OpenAI, Claude and these are actually to make requests over to the different servers. So, you can look up any model that you want. 
 
 So, since we are using open router, 
 
